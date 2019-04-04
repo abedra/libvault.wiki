@@ -1,0 +1,1 @@
+The following documentation describes the use of libvault.
