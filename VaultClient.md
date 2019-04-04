@@ -14,6 +14,6 @@ HttpErrorCallback httpErrorCallback = [&](std::string err) {
 };
 
 auto config = VaultConfig::make().getConfig();
-auto authStrategy = AppRole("9ce0eddc-0cd5-dd87-4c08-eb5ee9b3eca6", "043f002e-de24-6cd0-a37c-d44601400fb1");
+auto authStrategy = AppRole("role_id_guid", "secret_id_guid");
 auto vaultClient = VaultClient(config, authStrategy, httpErrorCallback);
 ```
